@@ -9,7 +9,7 @@ function IsMouseHover(boxX,boxY,width,height,mouseX,mouseY)
     end
 end
 
-function IsMouseOver(boxX,boxY,width,height,mouseX,mouseY,button)
+function IsMousePress(boxX,boxY,width,height,mouseX,mouseY,button)
     if(IsMouseHover(boxX,boxY,width,height,mouseX,mouseY) and button == 1) then
         return true
     else
